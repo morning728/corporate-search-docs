@@ -42,7 +42,7 @@ def read_project() -> tuple[dict, list[Path]]:
         paths.append(path)
     if not paths:
         raise ValueError("В файле contents не перечислены исходники.")
-    for name in ("makefile", "defaults.yaml", "bibliography.bib", "numeric-ru.csl", "template.docx"):
+    for name in ("makefile", "defaults.yaml", "bibliography.bib", "numeric-ru.csl", "template.docx", "tools/figure_numbers.lua"):
         if not (ROOT / name).is_file():
             raise ValueError(f"Не найден файл проекта: {name}")
     source = "\n".join(p.read_text(encoding="utf-8") for p in paths)

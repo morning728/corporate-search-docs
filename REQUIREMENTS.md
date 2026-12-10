@@ -2,11 +2,11 @@
 
 | Требование | Реализация в проекте | Что показать |
 | --- | --- | --- |
-| Сборочный make-файл | `makefile` с целями `all`, `check`, `docx`, `figures` | Команду `make docx` |
+| Сборочный make-файл | `makefile` с целями `all`, `check`, `test`, `docx`, `figures` | Команду `make docx` |
 | Markdown в нескольких файлах | Девять файлов в `md/`, порядок задаёт `contents` | Разделы и файл `contents` |
 | Оглавление | `table-of-contents: true` в `defaults.yaml` | Автоматическое оглавление Word |
 | Формулы LaTeX | Три отдельные формулы и обозначения в `md/07-supplement.md` | Исходник `$$ ... $$` и уравнения Word |
-| Рисунки | Схема в SVG и PNG, подключённая из Markdown | Рисунок 1 и файлы в `images/` |
+| Рисунки | Схема в SVG и PNG, подключённая из Markdown; автоматические номера подписей и ссылок | Подпись рисунка, ссылку в тексте и файлы в `images/` |
 | Таблицы | Markdown-таблица условного ранжирования | Таблицу 1 в исходнике и Word |
 | Список литературы | `bibliography.bib`, `numeric-ru.csl`, цитирования `[@ключ]` | Десять источников и ссылки в тексте |
 | Автоматическая генерация результата | Pandoc и Python, команда `make docx`, workflow GitHub Actions | `build/corporate-search.docx` |

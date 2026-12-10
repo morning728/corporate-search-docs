@@ -3,6 +3,9 @@ to: docx
 standalone: true
 table-of-contents: true
 number-sections: true
+filters:
+  - tools/figure_numbers.lua
+  - citeproc
 resource-path:
   - .
   - images
@@ -12,4 +15,3 @@ metadata:
   link-citations: true
 bibliography: bibliography.bib
 csl: numeric-ru.csl
-citeproc: true
